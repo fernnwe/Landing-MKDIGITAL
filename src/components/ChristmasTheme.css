@@ -146,6 +146,9 @@
 .christmas .text-accent {
   background: linear-gradient(120deg, var(--xmas-green) 0%, var(--xmas-cyan) 40%, var(--xmas-gold) 70%, var(--xmas-red) 100%);
   background-size: 250% 250%;
+  /* El atajo "background" reinicia background-clip: hay que volver a recortar el degradado al texto */
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .christmas .card:hover {
