@@ -85,7 +85,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     }, 0);
   }, [items]);
 
-  const TASA = 37;
+  const TASA = 36;
   const subtotalUSD = useMemo(
     () => Math.round((subtotal / TASA) * 100) / 100,
     [subtotal],

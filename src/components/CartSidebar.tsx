@@ -4,7 +4,7 @@ import { useCart } from '../context/CartContext';
 import './CartSidebar.css';
 
 const WA_NUMBER = '50581088124';
-const TASA = 37;
+const TASA = 36;
 
 function formatCordoba(n: number): string {
   return 'C$' + n.toLocaleString();

@@ -4,7 +4,7 @@ import { categorias } from '../data/productos';
 import { useCart } from '../context/CartContext';
 import './ProductCard.css';
 
-const TASA = 37;
+const TASA = 36;
 
 function parsePrecio(precio: string): number | null {
   const soloNum = precio.replace(/[^0-9,]/g, '').replace(/,/g, '');

@@ -6,7 +6,7 @@ import { useCart } from '../context/CartContext';
 import './ProductDetailModal.css';
 
 const WA_NUMBER = '50581088124';
-const TASA = 37;
+const TASA = 36;
 
 function parsePrecio(precio: string): number | null {
   const soloNum = precio.replace(/[^0-9,]/g, '').replace(/,/g, '');

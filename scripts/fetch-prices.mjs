@@ -3,7 +3,7 @@ import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const EXCHANGE_RATE = 37; // TASA = 37 (1 USD = C$37)
+const EXCHANGE_RATE = 36; // TASA = 36 (1 USD = C$36)
 const TIENDA_URL = 'https://softkeypc.com/tienda/';
 const OUTPUT = resolve(__dirname, '..', 'src', 'data', 'prices.ts');
 

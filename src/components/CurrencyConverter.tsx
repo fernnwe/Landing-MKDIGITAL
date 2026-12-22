@@ -2,12 +2,12 @@ import { useState } from 'react';
 import { Icon } from '@iconify/react';
 import './CurrencyConverter.css';
 
-const TASA = 37;
+const TASA = 36;
 const quickValues = [100, 500, 1000, 2000];
 
 export default function CurrencyConverter() {
   const [open, setOpen] = useState(true);
-  const [cordoba, setCordoba] = useState('370');
+  const [cordoba, setCordoba] = useState('360');
   const [dolar, setDolar] = useState('10');
 
   const updateFromC = (val: string) => {
@@ -31,7 +31,7 @@ export default function CurrencyConverter() {
       </div>
 
       <div className={`converter-body${open ? ' open' : ''}`}>
-        <p className="converter-rate"><Icon icon="mdi:information" /> 1 USD = C$37</p>
+        <p className="converter-rate"><Icon icon="mdi:information" /> 1 USD = C$36</p>
 
         <div className="converter-row">
           <div className="converter-field">
